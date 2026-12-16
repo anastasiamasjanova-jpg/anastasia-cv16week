@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anastasia CV</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<main class="cv">
+
+    <header class="profile">
+
+        <!-- Week 12: Photo carousel -->
+        <img src="/photo.png" alt="Profile photo" class="photo" id="profilePhoto">
+
+        <div class="profile-info">
+
+            <!-- Week 14: EJS personal data -->
+            <h1><%= data.nimi %> <%= data.perekonnanimi %></h1>
+
+            <h2>who i am?</h2>
+
+            <p>
+                I am a responsible, friendly and motivated person
+                with experience in police work at a border checkpoint.
+                My previous job helped me develop strong communication,
+                problem-solving and teamwork skills.
+                Currently, I am studying Social Work because I am
+                interested in helping people, supporting vulnerable
+                groups and making a positive difference in society.
+            </p>
+
+            <!-- Week 14: Personal data from JSON -->
+            <ul>
+                <li>Age: <%= data.vanus %></li>
+                <li>Email: <%= data["kontakt-e-post"] %></li>
+                <li>Location: <%= data.asukoht %></li>
+            </ul>
+
+        </div>
+    </header>
+
+    <section>
+        <h2>Work Experience</h2>
+
+        <h3>Police Officer – Border Checkpoint</h3>
+        <p class="date">2020–2024</p>
+
+        <h4>Main responsibilities:</h4>
+        <ul>
+            <li>Checking travel documents and passports.</li>
+            <li>Monitoring people crossing the border.</li>
+            <li>Ensuring safety and following security procedures.</li>
+            <li>Communicating with people from different countries and backgrounds.</li>
+            <li>Helping travellers and providing information.</li>
+            <li>Working in a team and handling stressful situations.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+
+        <h3>Social Work Studies</h3>
+        <p class="date">2024–Present</p>
+
+        <h4>Main areas of study:</h4>
+        <ul>
+            <li>Social support and social services.</li>
+            <li>Psychology and human behaviour.</li>
+            <li>Communication skills.</li>
+            <li>Supporting vulnerable individuals and families.</li>
+            <li>Social inclusion and community work.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+
+        <ul>
+            <li>Good communication skills.</li>
+            <li>Friendly and understanding.</li>
+            <li>Problem-solving.</li>
+            <li>Teamwork.</li>
+            <li>Responsibility and organisation.</li>
+            <li>Conflict resolution.</li>
+            <li>Ability to work under pressure.</li>
+            <li>Patience and active listening.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Languages</h2>
+
+        <ul>
+            <li>Russian – Native</li>
+            <li>Estonian – Intermediate</li>
+            <li>English – Intermediate</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Interests</h2>
+
+        <ul>
+            <li>Helping people and volunteering.</li>
+            <li>Psychology and personal development.</li>
+            <li>Community activities.</li>
+            <li>Learning about social issues.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Career Objective</h2>
+
+        <p>
+            My goal is to become a professional social worker
+            and use my previous work experience and newly acquired
+            knowledge to support people in difficult life situations.
+            I would like to contribute to society and help
+            individuals improve their quality of life.
+        </p>
+    </section>
+
+</main>
+
+<!-- Week 12: JavaScript photo carousel -->
+<script src="/script.js"></script>
+
+</body>
+</html>
